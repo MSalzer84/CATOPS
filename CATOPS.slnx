@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Projektmappenelemente/" />
+  <Project Path="CATOPS.csproj" Id="3865a628-827e-4e7e-863e-28547e27d30a">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
