@@ -361,3 +361,12 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# CATOPS-spezifisch
+CATOPS_Build/
+LibreHardwareMonitor-master/
+LibreHardwareMonitor-master.zip
+LibreHardwareMonitor.csproj
+LibreHardwareMonitor.sln
+dev.msalzer.png
+profilbild.png
