@@ -23,6 +23,9 @@ Version 14 ist verfügbar und steht zum Download bereit.
 Aktuelle Version: CATOPS_Toolkit 14.exe
 
  Sicherheit
-Jeder Release wird mit einer SHA-256 Prüfsumme verifiziert.
+Jeder Release wird mit einer SHA-256 Prüfsumme verifiziert. Damit kannst du sicherstellen, dass die heruntergeladene Datei nicht verändert oder beschädigt wurde — der berechnete Wert muss exakt mit dem unten angegebenen übereinstimmen.
+
+SHA-256 Prüfsumme (CATOPS_Toolkit 14.exe):
+60cb063c99f417ad8ae87e58cde3ca7a302b9f7603011149ef404aa17884ff37
 
 Prüfbefehl: certutil -hashfile "CATOPS_Toolkit 14.exe" SHA256
