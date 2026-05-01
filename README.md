@@ -1,4 +1,4 @@
-CATOPS Toolkit v1
+CATOPS Toolkit v14
 Ein leistungsstarkes IT-Support- und Diagnose-Tool für Windows-Administratoren.
 
 Das CATOPS Toolkit bündelt essenzielle System-Werkzeuge in einer zentralen Oberfläche, um die Diagnose, Wartung und Reparatur von Windows-Systemen massiv zu beschleunigen.
@@ -17,9 +17,12 @@ Nativer ZPL-Sender: Direktes Senden von Raw-Data an Zebra-Etikettendrucker unter
 
 WLAN-Signal-Analyse: Präzise Feldstärkemessung in dBm zur Lokalisierung von Funklöchern und Sicherheitsprüfung der Adapter.
 
+ Download
+Version 14 ist verfügbar und steht zum Download bereit.
+
+Aktuelle Version: CATOPS_Toolkit 14.exe
+
  Sicherheit
 Jeder Release wird mit einer SHA-256 Prüfsumme verifiziert.
 
-Aktueller Build: CATOPS_Toolkit 12 .exe
-
-Prüfbefehl: certutil -hashfile "CATOPS_Toolkit 12 .exe" SHA256
+Prüfbefehl: certutil -hashfile "CATOPS_Toolkit 14.exe" SHA256
