@@ -20,6 +20,9 @@ WLAN-Signal-Analyse: Präzise Feldstärkemessung in dBm zur Lokalisierung von Fu
  Download
 Version 14 ist verfügbar und steht zum Download bereit.
 
+- GitHub: CATOPS_Toolkit 14.exe (direkt aus diesem Repository)
+- Eigener Server: https://dev.msalzer.dscloud.me/
+
 Aktuelle Version: CATOPS_Toolkit 14.exe
 
  Sicherheit
